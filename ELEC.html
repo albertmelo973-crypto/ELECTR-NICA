@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conceptos Basicos de Electronica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <span class="brand">ElectroLab</span>
+      <a href="#temas">Ver temas</a>
+    </nav>
+
+    <section class="hero-content">
+      <div>
+        <p class="eyebrow">Guia visual para principiantes</p>
+        <h1>Conceptos basicos de electronica en una sola pagina</h1>
+        <p class="lead">
+          Aprende que es la corriente, el voltaje, la resistencia y los componentes
+          mas usados de forma clara, rapida y con ejemplos cotidianos.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#fundamentos">Empezar</a>
+          <a class="button secondary" href="#componentes">Componentes</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h2>Idea clave</h2>
+        <p>La electronica estudia como se controla el flujo de electrones para crear circuitos utiles.</p>
+        <div class="signal">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </aside>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="fundamentos">
+      <div class="section-heading">
+        <p class="eyebrow">Fundamentos</p>
+        <h2>Las tres magnitudes esenciales</h2>
+      </div>
+
+      <div class="card-grid">
+        <article class="info-card accent-gold">
+          <h3>Voltaje</h3>
+          <p>Es la fuerza que impulsa a los electrones a moverse en un circuito. Se mide en voltios (V).</p>
+          <small>Ejemplo: una pila AA entrega alrededor de 1.5 V.</small>
+        </article>
+
+        <article class="info-card accent-blue">
+          <h3>Corriente</h3>
+          <p>Es la cantidad de carga electrica que circula por un conductor. Se mide en amperios (A).</p>
+          <small>Ejemplo: un cargador de celular puede entregar 2 A.</small>
+        </article>
+
+        <article class="info-card accent-red">
+          <h3>Resistencia</h3>
+          <p>Es la oposicion al paso de la corriente. Se mide en ohmios (Ohm).</p>
+          <small>Ejemplo: una resistencia limita la corriente para proteger un LED.</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="temas">
+      <div class="section-heading">
+        <p class="eyebrow">Relacion entre variables</p>
+        <h2>Ley de Ohm</h2>
+      </div>
+
+      <div class="law-layout">
+        <article class="formula-card">
+          <p class="formula">V = I x R</p>
+          <p>Permite calcular voltaje, corriente o resistencia cuando conoces las otras dos variables.</p>
+        </article>
+
+        <div class="steps">
+          <div class="step">
+            <strong>Si aumenta el voltaje</strong>
+            <p>La corriente tiende a subir si la resistencia se mantiene igual.</p>
+          </div>
+          <div class="step">
+            <strong>Si aumenta la resistencia</strong>
+            <p>La corriente disminuye si el voltaje no cambia.</p>
+          </div>
+          <div class="step">
+            <strong>Uso practico</strong>
+            <p>Sirve para elegir resistencias, revisar circuitos y evitar sobrecargas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="componentes">
+      <div class="section-heading">
+        <p class="eyebrow">Elementos del circuito</p>
+        <h2>Componentes basicos</h2>
+      </div>
+
+      <div class="component-grid">
+        <article class="component-card">
+          <h3>Resistor</h3>
+          <p>Controla la corriente y divide voltajes dentro del circuito.</p>
+        </article>
+        <article class="component-card">
+          <h3>Capacitor</h3>
+          <p>Almacena energia temporalmente y ayuda a filtrar señales.</p>
+        </article>
+        <article class="component-card">
+          <h3>Diodo</h3>
+          <p>Permite el paso de corriente en una sola direccion.</p>
+        </article>
+        <article class="component-card">
+          <h3>LED</h3>
+          <p>Es un diodo que emite luz al recibir corriente adecuada.</p>
+        </article>
+        <article class="component-card">
+          <h3>Transistor</h3>
+          <p>Funciona como interruptor o amplificador en miles de dispositivos.</p>
+        </article>
+        <article class="component-card">
+          <h3>Fuente</h3>
+          <p>Entrega la energia electrica necesaria para alimentar el circuito.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="section-heading">
+        <p class="eyebrow">Consejos</p>
+        <h2>Buenas practicas al empezar</h2>
+      </div>
+
+      <div class="tips">
+        <p>Trabaja primero con voltajes bajos.</p>
+        <p>Revisa la polaridad antes de conectar componentes.</p>
+        <p>Usa resistencias con LEDs para no quemarlos.</p>
+        <p>Mide con multimetro para comprobar tus calculos.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
